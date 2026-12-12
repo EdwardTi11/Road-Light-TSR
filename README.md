@@ -11,6 +11,8 @@ Unlike larger transfer-learning approaches, RoadLightTSR prioritizes:
 
 The project demonstrates that compact CNN architectures can achieve strong classification performance while maintaining real-time inference capabilities.
 
+> 📄 **Published Paper:** This work is described in *The Performance of Lightweight CNN Architectures on Traffic Sign Recognition Accuracy and Latency*, published in *IJHSR* (2026, Vol. 8, Issue 23, pp. 45–48) — [Download PDF](https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume8-issue23/IJHSR_2026_823_8.pdf) (DOI: `10.36838/IJHSR823.8`).
+> 
 ## 📁 Repository Structure
 
 ```text
@@ -163,6 +165,22 @@ Then execute all notebook cells sequentially to reproduce training, evaluation, 
 * Seaborn
 * Jupyter Notebook
 
+## 📄 Citation
+
+If you reference RoadLightTSR or its benchmarks, please cite:
+
+```bibtex
+@article{titov2026roadlighttsr,
+  title   = {The Performance of Lightweight CNN Architectures on Traffic Sign Recognition Accuracy and Latency},
+  author  = {Titov, Edward},
+  journal = {International Journal of High School Research},
+  volume  = {8},
+  number  = {23},
+  pages   = {45--48},
+  year    = {2026},
+  url     = {[https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume8-issue23/IJHSR_2026_823_8.pdf](https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume8-issue23/IJHSR_2026_823_8.pdf)}
+}
+```
 ## 📄 License
 
 This project is licensed under the MIT License.
