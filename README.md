@@ -115,7 +115,7 @@ The normalized error bar highlights class-wise performance and common misclassif
 
 ```bash
 git clone https://github.com/EdwardTi11/Road-Light-TSR.git
-cd RoadLightTSR
+cd Road-Light-TSR
 ```
 
 ### Create a virtual environment
@@ -178,7 +178,7 @@ If you reference RoadLightTSR or its benchmarks, please cite:
   number  = {23},
   pages   = {45--48},
   year    = {2026},
-  url     = {[https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume8-issue23/IJHSR_2026_823_8.pdf](https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume8-issue23/IJHSR_2026_823_8.pdf)}
+  url     = {https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume8-issue23/IJHSR_2026_823_8.pdf}
 }
 ```
 ## 📄 License
